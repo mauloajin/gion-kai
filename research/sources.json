@@ -1,0 +1,46 @@
+{
+  "checkedAt": "2026-12-02",
+  "google": {
+    "index": 7,
+    "cid": "7248362955287871401",
+    "name": "祇園 甲斐",
+    "address": "〒605-0073 京都府京都市東山区祇園町北側２８２−１６",
+    "phone": "075-744-0490",
+    "hours": "17:30〜23:00（L.O.22:00）",
+    "closed": "営業日は予約ページ・Instagramでご確認ください。",
+    "hoursConflict": "Googleの通常時間は火〜金17:30-23、土日月休。現行IGは月〜土17:30-23。曜日の矛盾が残るため固定定休日の断定を省略。旧公式18時開始よりGoogle/IG一致17:30を採用。"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=7248362955287871401",
+    "https://kai.olaii.jp/",
+    "https://kai.olaii.jp/food/",
+    "https://res-reserve.com/ja/restaurants/kai",
+    "https://res-reserve.com/ja/restaurants/kai/plans/e916f803-a26d-4678-bb6c-727da686dd73",
+    "https://www.instagram.com/olaii_kai/"
+  ],
+  "photoSource": {
+    "folder": "1dxNAKabSRR09NOOSjVe6mDBKLbCN_reo",
+    "hero": {
+      "driveId": "1e1WFf7D43KA-vaeM3wQwCDkYRPQuwDuz",
+      "title": "E39F2C83-5D5B-403A-8D4C-8E2E5FE904E6.jpeg",
+      "width": 1179,
+      "height": 1178
+    },
+    "detail": {
+      "driveId": "1WjNVTbRtQAugFd4lQAESudlEe3_g3GJL",
+      "title": "FDB9A253-B0FE-4128-A664-423AE4417F11.jpeg",
+      "width": 1179,
+      "height": 1132
+    }
+  },
+  "omissions": [
+    "Google通常曜日と現在のInstagramで営業日が一致しないため、固定定休日・曜日別営業を断定しない。",
+    "古い食べログ掲載のInstagram olaiikaiは採用しない。親が実プロフィールで確認したolaii_kaiを採用。",
+    "投稿内のランチ営業は今回の原本で確定できないため省略。",
+    "英語メニューありの古い媒体記載は予約ページの明示条件と矛盾するため採用しない。",
+    "総席数は媒体内で合計が一致しないため掲載しない。",
+    "税区分や重複価格が不明なアラカルト価格は転記しない。"
+  ],
+  "sourcePriority": "Google Maps current public name and basic fields; official and booking pages for details",
+  "instagramDirectProfileVerified": true
+}
